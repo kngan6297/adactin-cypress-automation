@@ -1,0 +1,16 @@
+{
+  "name": "adactin-cypress-automation",
+  "version": "1.0.0",
+  "description": "Cypress E2E automation tests for Adactin Hotel App authentication",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "cypress run"
+  },
+  "keywords": ["cypress", "automation", "adactin", "e2e"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.16.0"
+  }
+}
